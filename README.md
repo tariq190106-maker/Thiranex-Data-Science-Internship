@@ -6,7 +6,8 @@
 ![Status](https://img.shields.io/badge/Status-In%20Progress-success)
 
 [![Architecture Diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/tariq190106-maker/thiranex-data-science-internship?utm_source=readme&utm_medium=badge)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/tariq190106-maker/Thiranex-Data-Science-Internship)
+[![Ask DeepWiki](https://img.shields.io/badge/DeepWiki-Explore%20Documentation-blue?logo=readthedocs)](https://deepwiki.com/tariq190106-maker/Thiranex-Data-Science-Internship)
+
 
 > A practical documentation of my Data Science Internship, covering data preprocessing, exploratory data analysis, visualization, and machine learning.
 
