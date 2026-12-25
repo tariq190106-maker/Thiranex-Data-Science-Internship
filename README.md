@@ -2,13 +2,18 @@
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-success)
 
 ## About
 
+Welcome to my Data Science Internship repository!
+
 This repository documents my practical work, assignments, experiments, and learning journey during my **Data Science Internship at Thiranex EduTech LLP**.
 
-The repository contains Jupyter notebooks covering data preprocessing, exploratory data analysis, visualization, machine learning, and model evaluation.
+Throughout this internship, I will be working on real-world datasets, performing data preprocessing, exploratory data analysis (EDA), visualization, predictive modeling, and machine learning implementation using Python.
+
+Each task is documented through Jupyter Notebooks, along with relevant datasets, visualizations, and implementation results.
 
 ## Internship Details
 
@@ -25,59 +30,103 @@ The repository contains Jupyter notebooks covering data preprocessing, explorato
 
 ## Technologies & Tools
 
-- Python
-- Jupyter Notebook
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
+- **Programming:** Python
+- **Development Environment:** Jupyter Notebook, GitHub Codespaces
+- **Data Manipulation:** NumPy, Pandas
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Version Control:** Git & GitHub
 
 ## Repository Structure
 
 ```text
 Thiranex-Data-Science-Internship/
 │
-├── Task-01-Data-Preprocessing/
-│   └── data_preprocessing.ipynb
+├── Task 01 - Data Cleaning and Visualization/
+│   ├── data_cleaning_visualization.ipynb
+│   ├── task1.csv
+│   ├── task1_cleaned.csv
+│   ├── Correlation Heatmap.png
+│   ├── Department Distribution.png
+│   ├── Department_HR.png
+│   ├── Department_IT.png
+│   ├── Salary Distribution.png
+│   ├── Salary vs Age.png
+│   └── Salary vs Age by Department.png
 │
-├── Task-02-Data-Visualization/
-│   └── data_visualization.ipynb
-│
-├── Task-03-Machine-Learning/
-│   └── machine_learning.ipynb
-│
-├── Task-04-Model-Evaluation/
-│   └── model_evaluation.ipynb
+├── Task 02 - Predictive Modeling/
+│   └── (Coming Soon)
 │
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── .gitignore
 ```
 
-*Folders and notebooks will be added as the internship progresses.*
+*The repository structure will evolve as new internship assignments are completed.*
 
 ## Internship Tasks & Progress
 
 | Task | Description | Status |
 |---|---|---|
-| Task 01 | Data Preprocessing | In Progress |
-| Task 02 | Data Visualization | Upcoming |
-| Task 03 | Machine Learning | Upcoming |
-| Task 04 | Model Evaluation | Upcoming |
+| 01 | Data Cleaning & Visualization | Completed |
+| 02 | Predictive Modeling Using Machine Learning | Upcoming |
+
+## Task 01: Data Cleaning & Visualization
+
+**Objective:** Work with a raw dataset to clean, process, analyze, and visualize meaningful insights.
+
+Key activities:
+
+- Loading and inspecting the raw dataset using Pandas.
+- Identifying and handling missing values.
+- Checking duplicate records and data inconsistencies.
+- Processing and transforming data for analysis.
+- Performing Exploratory Data Analysis (EDA).
+- Analyzing numerical and categorical variables.
+- Creating visualizations using Matplotlib and Seaborn.
+- Generating a correlation heatmap to examine relationships between numerical variables.
+- Saving the cleaned dataset and visualization outputs.
+
+**Deliverables:** Jupyter Notebook, cleaned dataset, and visualization images.
+
+## Task 02: Predictive Modeling Using Machine Learning
+
+**Objective:** Build a machine learning model to predict outcomes based on the given dataset.
+
+Planned activities:
+
+- Dataset inspection and preprocessing.
+- Feature selection and preparation.
+- Applying suitable machine learning algorithms.
+- Training and testing predictive models.
+- Evaluating model performance.
+- Analyzing prediction results.
+
+*Implementation and results will be documented upon completion.*
 
 ## Learning Objectives
 
-- Understand and preprocess real-world datasets.
+- Develop practical skills in Python for Data Science.
+- Understand data cleaning and preprocessing techniques.
 - Handle missing values, outliers, and duplicate records.
 - Perform Exploratory Data Analysis (EDA).
-- Create meaningful data visualizations.
-- Implement supervised machine learning algorithms.
-- Evaluate models using appropriate performance metrics.
-- Develop practical problem-solving skills using Python.
+- Create meaningful and informative data visualizations.
+- Understand and implement supervised machine learning algorithms.
+- Evaluate predictive models using appropriate performance metrics.
+- Improve problem-solving and analytical skills through practical projects.
+- Maintain professional documentation and version control using GitHub.
 
 ## Progress & Updates
 
-This repository will be updated regularly with completed assignments, Jupyter notebooks, visualizations, and implementation results throughout the internship.
+This repository will be updated throughout the internship with:
+
+- Completed assignments and Jupyter Notebooks.
+- Dataset preprocessing and analysis.
+- Visualizations and experimental results.
+- Machine learning implementations.
+- Key observations and learning outcomes.
+
+All work is organized task-wise to maintain transparency, reproducibility, and ease of reference.
 
 ---
 
