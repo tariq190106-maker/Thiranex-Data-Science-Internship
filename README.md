@@ -5,6 +5,10 @@
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-success)
 
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/tariq190106-maker/thiranex-data-science-internship?utm_source=readme&utm_medium=badge)
+
+
 ## About
 
 Welcome to my Data Science Internship repository!
