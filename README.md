@@ -5,9 +5,10 @@
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-success)
 
+[![Architecture Diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/tariq190106-maker/thiranex-data-science-internship?utm_source=readme&utm_medium=badge)
+[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/tariq190106-maker/Thiranex-Data-Science-Internship)
 
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/tariq190106-maker/thiranex-data-science-internship?utm_source=readme&utm_medium=badge)
-
+> A practical documentation of my Data Science Internship, covering data preprocessing, exploratory data analysis, visualization, and machine learning.
 
 ## About
 
@@ -15,9 +16,17 @@ Welcome to my Data Science Internship repository!
 
 This repository documents my practical work, assignments, experiments, and learning journey during my **Data Science Internship at Thiranex EduTech LLP**.
 
-Throughout this internship, I will be working on real-world datasets, performing data preprocessing, exploratory data analysis (EDA), visualization, predictive modeling, and machine learning implementation using Python.
+Throughout this internship, I work with datasets to perform data preprocessing, Exploratory Data Analysis (EDA), data visualization, predictive modeling, and machine learning implementation using Python.
 
-Each task is documented through Jupyter Notebooks, along with relevant datasets, visualizations, and implementation results.
+Each assignment is documented through Jupyter Notebooks, supported by relevant datasets, visualizations, and implementation results.
+
+## Explore the Repository
+
+| Resource | Description |
+|---|---|
+| [GitHub Repository](https://github.com/tariq190106-maker/Thiranex-Data-Science-Internship) | Source code, notebooks, datasets, and project files |
+| [GitDiagram](https://gitdiagram.com/tariq190106-maker/thiranex-data-science-internship) | Visual representation of repository architecture |
+| [DeepWiki](https://deepwiki.com/tariq190106-maker/Thiranex-Data-Science-Internship) | AI-generated repository documentation and technical overview |
 
 ## Internship Details
 
@@ -79,7 +88,7 @@ Thiranex-Data-Science-Internship/
 
 **Objective:** Work with a raw dataset to clean, process, analyze, and visualize meaningful insights.
 
-Key activities:
+### Key Activities
 
 - Loading and inspecting the raw dataset using Pandas.
 - Identifying and handling missing values.
@@ -91,13 +100,16 @@ Key activities:
 - Generating a correlation heatmap to examine relationships between numerical variables.
 - Saving the cleaned dataset and visualization outputs.
 
-**Deliverables:** Jupyter Notebook, cleaned dataset, and visualization images.
+**Deliverables:**
+- Jupyter Notebook containing the complete implementation.
+- Original and cleaned datasets.
+- Data visualizations and analytical outputs.
 
 ## Task 02: Predictive Modeling Using Machine Learning
 
 **Objective:** Build a machine learning model to predict outcomes based on the given dataset.
 
-Planned activities:
+### Planned Activities
 
 - Dataset inspection and preprocessing.
 - Feature selection and preparation.
@@ -116,7 +128,7 @@ Planned activities:
 - Perform Exploratory Data Analysis (EDA).
 - Create meaningful and informative data visualizations.
 - Understand and implement supervised machine learning algorithms.
-- Evaluate predictive models using appropriate performance metrics.
+- Evaluate models using appropriate performance metrics.
 - Improve problem-solving and analytical skills through practical projects.
 - Maintain professional documentation and version control using GitHub.
 
