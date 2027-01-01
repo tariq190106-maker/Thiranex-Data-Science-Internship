@@ -1,67 +1,94 @@
-# Data Science Internship | Thiranex EduTech LLP
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
-![Keras](https://img.shields.io/badge/Keras-Deep%20Learning-D00000?logo=keras)
-![Status](https://img.shields.io/badge/Status-In%20Progress-success)
+<img src="assets/readme-hero.svg" alt="Thiranex Data Science Internship — Data to insight to intelligent models" width="100%">
 
-[![Architecture Diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/tariq190106-maker/thiranex-data-science-internship?utm_source=readme&utm_medium=badge)
-[![Ask DeepWiki](https://img.shields.io/badge/DeepWiki-Explore%20Documentation-blue?logo=readthedocs)](https://deepwiki.com/tariq190106-maker/Thiranex-Data-Science-Internship)
+# Data Science Internship
+### Thiranex EduTech LLP
 
-> A practical documentation of my Data Science Internship, covering data preprocessing, exploratory data analysis, visualization, and machine learning.
+<p>
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/TensorFlow%20%2F%20Keras-Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow and Keras">
+  <img src="https://img.shields.io/badge/Status-In%20Progress-168A65?style=flat-square" alt="In progress">
+</p>
 
-## About
+**A hands-on learning record in data preparation, exploratory analysis, visualization, and machine learning.**
 
-This repository documents my practical work, assignments, experiments, and learning journey during my **Data Science Internship at Thiranex EduTech LLP**.
+[Internship work](#-internship-work) · [Featured project](#-featured-project-malaria-cell-classification) · [Tech stack](#-tools--technologies)
 
-It contains Jupyter notebooks covering data preprocessing, exploratory data analysis, visualization, machine learning, and model evaluation.
+</div>
 
-## Internship Details
+---
 
-| Detail | Information |
+## Overview
+
+This repository documents my practical work, assignments, experiments, and learning during my **Data Science Internship at Thiranex EduTech LLP**.
+
+The notebooks follow a practical workflow: prepare data, explore patterns, build models, and evaluate results. The repository is intended as a transparent record of the work and concepts I am learning—not as a collection of production-ready systems.
+
+## Internship at a glance
+
+| | |
 |---|---|
-| Intern Name | Tariq Ahmed |
-| Roll Number | 2303335 |
-| Organization | Thiranex EduTech LLP |
-| Internship Role | Data Science Intern |
-| Duration | 18 December 2026 – 17 January 2027 |
-| Work Mode | Remote / Project-Based |
-| Department | Computer Science and Engineering |
-| University | Nagaland University |
+| **Intern** | Tariq Ahmed |
+| **Role** | Data Science Intern |
+| **Organization** | Thiranex EduTech LLP |
+| **Duration** | 18 December 2026 – 17 January 2027 |
+| **Work mode** | Remote / Project-Based |
+| **Department** | Computer Science and Engineering |
+| **University** | Nagaland University |
+| **Roll number** | 2303335 |
 
-## Internship Tasks & Progress
+## 🧭 Internship work
 
-| Task | Description | Status |
+The work is organized by task. Each task folder contains the relevant notebook and supporting files.
+
+| Task | Focus | Progress |
 |---|---|---|
-| Task 01 | [Data Cleaning and Visualization](Task%2001%20-Data%20Cleaning%20and%20Visualization/) | Completed |
-| Task 02 | [Predictive Modeling Using Machine Learning](Task02-Predictive%20Modeling%20Using%20Machine%20Learning/) | Completed |
-| Task 03 | Machine Learning | Upcoming |
-| Task 04 | Model Evaluation | Upcoming |
+| [Task 01 — Data Cleaning and Visualization](Task%2001%20-Data%20Cleaning%20and%20Visualization/) | Data preparation, cleaning, exploration, and visual analysis | **Completed** |
+| [Task 02 — Predictive Modeling Using Machine Learning](Task02-Predictive%20Modeling%20Using%20Machine%20Learning/) | Predictive modeling and malaria cell image classification | **Completed** |
+| Task 03 | Machine learning | Upcoming |
+| Task 04 | Model evaluation | Upcoming |
 
-## Task 02: Malaria Cell Classification
+## 🔬 Featured project: Malaria cell classification
 
-A Convolutional Neural Network (CNN) built with Keras that classifies red blood cell images as **Parasitized** or **Uninfected**.
+For Task 02, I built a **Convolutional Neural Network (CNN) using Keras** to classify red blood cell images into two categories:
 
-- **Dataset:** [NIH Malaria Cell Images](https://www.kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria), 27,558 images in two balanced classes (not stored in this repository)
-- **Split:** 70% training, 15% validation, 15% test (stratified)
-- **Preprocessing:** resizing to 128×128, rescaling, random flips and rotations
-- **Evaluation:** confusion matrix, classification report, and ROC-AUC
-- **Saved model:** `malaria_cnn.keras`
+- **Parasitized**
+- **Uninfected**
 
-**Limitations:** the split is image-wise rather than patient-wise, so test scores may be optimistic. This is a learning project and not for medical diagnosis.
+<details>
+<summary><strong>Project details</strong></summary>
 
-## Technologies & Tools
+| Component | Details |
+|---|---|
+| Dataset | [NIH Malaria Cell Images](https://www.kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria) |
+| Dataset size | 27,558 images across two balanced classes |
+| Data availability | Dataset is not stored in this repository |
+| Data split | 70% training · 15% validation · 15% testing (stratified) |
+| Image preprocessing | Resize to 128 × 128 and rescale |
+| Augmentation | Random flips and rotations |
+| Evaluation | Confusion matrix, classification report, and ROC-AUC |
+| Saved model | `malaria_cnn.keras` |
 
-- **Programming:** Python
-- **Development Environment:** Jupyter Notebook, GitHub Codespaces
-- **Data Manipulation:** NumPy, Pandas
-- **Data Visualization:** Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn
-- **Deep Learning:** TensorFlow, Keras
-- **Version Control:** Git & GitHub
+</details>
 
-## Repository Structure
+**Important limitation:** The split is image-wise rather than patient-wise, so the test results may be optimistic. This is an educational project and is **not intended for medical diagnosis**.
+
+## 🧰 Tools & technologies
+
+| Area | Tools |
+|---|---|
+| Programming | Python |
+| Development | Jupyter Notebook, GitHub Codespaces |
+| Data manipulation | NumPy, Pandas |
+| Visualization | Matplotlib, Seaborn |
+| Machine learning | Scikit-learn |
+| Deep learning | TensorFlow, Keras |
+| Version control | Git, GitHub |
+
+## 📁 Repository structure
 
 ```text
 Thiranex-Data-Science-Internship/
@@ -70,33 +97,43 @@ Thiranex-Data-Science-Internship/
 │   ├── data_cleaning_visualization.ipynb
 │   ├── task1.csv
 │   ├── task1_cleaned.csv
-│   └── (plots)
+│   └── plots/
 │
 ├── Task02-Predictive Modeling Using Machine Learning/
 │   ├── Predictive Modeling Using Machine Learning.ipynb
 │   ├── malaria_cnn.keras
-│   └── (plots)
+│   └── plots/
 │
+├── assets/
+│   └── readme-hero.svg
 ├── README.md
 ├── requirements.txt
 └── .gitignore
 ```
 
-## Learning Objectives
+*The `plots/` entries represent supporting visualizations; exact filenames may vary as the work develops.*
 
-- Develop practical skills in Python for Data Science.
-- Understand data cleaning and preprocessing techniques.
+## 🎯 Learning objectives
+
+Through these tasks, I aim to:
+
+- Build practical Python skills for data science.
+- Apply data cleaning and preprocessing techniques.
 - Handle missing values, outliers, and duplicate records.
-- Perform Exploratory Data Analysis (EDA).
-- Create meaningful data visualizations.
+- Perform exploratory data analysis (EDA).
+- Communicate patterns through meaningful visualizations.
 - Implement supervised machine learning and deep learning models.
 - Evaluate models using appropriate performance metrics.
-- Develop practical problem-solving skills using Python.
+- Improve practical problem-solving through notebook-based experiments.
 
----
+## About me
 
 **Tariq Ahmed**  
-B.Tech – Computer Science and Engineering  
+B.Tech — Computer Science and Engineering  
 Nagaland University, Kohima, Meriema
 
-*Learning • Building • Documenting*
+<div align="center">
+
+*Learning · Building · Documenting*
+
+</div>
