@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="tp-title tp-desc">
+  <title id="tp-title">Internship task progress: two completed tasks and two planned</title>
+  <desc id="tp-desc">A progress board listing Task 01 Data Cleaning and Visualization as completed, Task 02 Predictive Modeling and Machine Learning as completed, Task 03 Machine Learning as planned, and Task 04 Model Evaluation as planned.</desc>
+
+  <rect width="1200" height="480" rx="24" fill="#06111D"/>
+  <rect x="56" y="34" width="96" height="4" rx="2" fill="#34D399"/>
+  <text x="56" y="82" fill="#6EE7B7" font-size="16" font-weight="700" letter-spacing="2.4">INTERNSHIP PROGRESS</text>
+  <text x="1144" y="82" fill="#94A3B8" font-size="18" text-anchor="end">2 of 4 tasks complete</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- Row 1 -->
+    <text x="56" y="158" fill="#34D399" font-size="32" font-weight="700">01</text>
+    <text x="140" y="150" fill="#F1F5F9" font-size="28" font-weight="700">Data Cleaning &amp; Visualization</text>
+    <text x="140" y="190" fill="#B7C7D1" font-size="22">42 records → 29 cleaned rows · 7 visualizations</text>
+    <rect x="790" y="136" width="190" height="38" rx="19" fill="#0E2A24" stroke="#34D399" stroke-width="1.4"/>
+    <text x="885" y="161" fill="#6EE7B7" font-size="20" font-weight="700" text-anchor="middle">COMPLETED</text>
+    <rect x="1000" y="152" width="180" height="10" rx="5" fill="#16283A"/>
+    <rect x="1000" y="152" width="180" height="10" rx="5" fill="#34D399"/>
+    <line x1="56" y1="212" x2="1144" y2="212" stroke="#16283A" stroke-width="1.5"/>
+
+    <!-- Row 2 -->
+    <text x="56" y="245" fill="#34D399" font-size="32" font-weight="700">02</text>
+    <text x="140" y="237" fill="#F1F5F9" font-size="28" font-weight="700">Predictive Modeling &amp; Machine Learning</text>
+    <text x="140" y="277" fill="#B7C7D1" font-size="22">27,558 images · 95.91% test accuracy · CNN</text>
+    <rect x="790" y="221" width="190" height="38" rx="19" fill="#0E2A24" stroke="#34D399" stroke-width="1.4"/>
+    <text x="885" y="246" fill="#6EE7B7" font-size="20" font-weight="700" text-anchor="middle">COMPLETED</text>
+    <rect x="1000" y="237" width="180" height="10" rx="5" fill="#16283A"/>
+    <rect x="1000" y="237" width="180" height="10" rx="5" fill="#34D399"/>
+    <line x1="56" y1="297" x2="1144" y2="297" stroke="#16283A" stroke-width="1.5"/>
+
+    <!-- Row 3 -->
+    <text x="56" y="332" fill="#64748B" font-size="32" font-weight="700">03</text>
+    <text x="140" y="324" fill="#94A3B8" font-size="28" font-weight="700">Machine Learning</text>
+    <text x="140" y="364" fill="#7C8EA3" font-size="22">Upcoming module</text>
+    <rect x="790" y="301" width="190" height="38" rx="19" fill="#2A1E0B" stroke="#F59E0B" stroke-width="1.4"/>
+    <text x="885" y="326" fill="#FCD34D" font-size="20" font-weight="700" text-anchor="middle">PLANNED</text>
+    <rect x="1000" y="322" width="180" height="10" rx="5" fill="#16283A"/>
+    <line x1="56" y1="382" x2="1144" y2="382" stroke="#16283A" stroke-width="1.5"/>
+
+    <!-- Row 4 -->
+    <text x="56" y="419" fill="#64748B" font-size="32" font-weight="700">04</text>
+    <text x="140" y="411" fill="#94A3B8" font-size="28" font-weight="700">Model Evaluation</text>
+    <text x="140" y="451" fill="#7C8EA3" font-size="22">Upcoming module</text>
+    <rect x="790" y="386" width="190" height="38" rx="19" fill="#2A1E0B" stroke="#F59E0B" stroke-width="1.4"/>
+    <text x="885" y="411" fill="#FCD34D" font-size="20" font-weight="700" text-anchor="middle">PLANNED</text>
+    <rect x="1000" y="402" width="180" height="10" rx="5" fill="#16283A"/>
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t1-title t1-desc">
+  <title id="t1-title">Task 01 data cleaning pipeline: 42 rows to 29 rows</title>
+  <desc id="t1-desc">A five-stage cleaning pipeline. Raw data has 42 records and five columns. Missing values total 11: 4 ages filled with the median and 7 salaries filled with the mean. Deduplication by name and age removes 11 rows, leaving 31. A 1.5 times interquartile range filter removes 2 salary outliers, leaving 29. The final table is 29 rows by 6 columns after datetime conversion and one-hot encoding.</desc>
+
+  <rect width="1200" height="600" rx="24" fill="#06111D"/>
+  <rect x="56" y="34" width="96" height="4" rx="2" fill="#34D399"/>
+  <text x="56" y="82" fill="#6EE7B7" font-size="16" font-weight="700" letter-spacing="2.2">TASK 01 · DATA CLEANING &amp; VISUALIZATION</text>
+  <text x="52" y="140" fill="#F8FAFC" font-size="44" font-weight="800" letter-spacing="-1">42 rows in, 29 rows out.</text>
+  <text x="56" y="188" fill="#B7C7D1" font-size="20">A small HR dataset used to practice missing-value handling, deduplication, outlier removal, and encoding.</text>
+  <line x1="56" y1="220" x2="1144" y2="220" stroke="#16323F" stroke-width="1.5"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- 01 -->
+    <rect x="48" y="250" width="200" height="220" rx="16" fill="#0B1E2C" stroke="#1D4A42" stroke-width="1.5"/>
+    <text x="72" y="286" fill="#6EE7B7" font-size="15" font-weight="700" letter-spacing="1.8">01 · RAW</text>
+    <text x="72" y="326" fill="#F1F5F9" font-size="24" font-weight="700">42 records</text>
+    <g fill="#94A3B8" font-size="17">
+      <text x="72" y="360">5 source columns</text>
+      <text x="72" y="386">Name · Age · Salary</text>
+      <text x="72" y="412">Join_Date ·</text>
+      <text x="72" y="438">Department</text>
+    </g>
+
+    <!-- 02 -->
+    <rect x="264" y="250" width="200" height="220" rx="16" fill="#0B1E2C" stroke="#1D4A42" stroke-width="1.5"/>
+    <text x="288" y="286" fill="#6EE7B7" font-size="15" font-weight="700" letter-spacing="1.8">02 · MISSING</text>
+    <text x="288" y="326" fill="#F1F5F9" font-size="24" font-weight="700">11 values</text>
+    <g fill="#94A3B8" font-size="18">
+      <text x="288" y="366">Age: 4 missing</text>
+      <text x="288" y="396">→ median fill</text>
+      <text x="288" y="426">Salary: 7 missing</text>
+      <text x="288" y="456">→ mean fill</text>
+    </g>
+
+    <!-- 03 -->
+    <rect x="480" y="250" width="200" height="220" rx="16" fill="#0B1E2C" stroke="#1D4A42" stroke-width="1.5"/>
+    <text x="504" y="286" fill="#6EE7B7" font-size="15" font-weight="700" letter-spacing="1.8">03 · DEDUPE</text>
+    <text x="504" y="326" fill="#F1F5F9" font-size="24" font-weight="700">11 removed</text>
+    <g fill="#94A3B8" font-size="18">
+      <text x="504" y="360">By Name + Age</text>
+      <text x="504" y="386">42 → 31 rows</text>
+      <text x="504" y="412">Exact duplicates</text>
+      <text x="504" y="438">after cleanup</text>
+    </g>
+
+    <!-- 04 -->
+    <rect x="696" y="250" width="200" height="220" rx="16" fill="#0B1E2C" stroke="#1D4A42" stroke-width="1.5"/>
+    <text x="720" y="286" fill="#6EE7B7" font-size="15" font-weight="700" letter-spacing="1.8">04 · OUTLIERS</text>
+    <text x="720" y="326" fill="#F1F5F9" font-size="24" font-weight="700">2 removed</text>
+    <g fill="#94A3B8" font-size="18">
+      <text x="720" y="360">1.5×IQR filter</text>
+      <text x="720" y="386">on Salary</text>
+      <text x="720" y="412">31 → 29 rows</text>
+      <text x="720" y="438">salary tails</text>
+    </g>
+
+    <!-- 05 -->
+    <rect x="912" y="250" width="200" height="220" rx="16" fill="#0E2A24" stroke="#34D399" stroke-width="1.8"/>
+    <text x="936" y="286" fill="#6EE7B7" font-size="15" font-weight="700" letter-spacing="1.8">05 · PREPARE</text>
+    <text x="936" y="326" fill="#F1F5F9" font-size="24" font-weight="700">29 × 6</text>
+    <g fill="#B7C7D1" font-size="18">
+      <text x="936" y="360">Datetime type</text>
+      <text x="936" y="386">One-hot Dept.</text>
+      <text x="936" y="412">drop_first=True</text>
+      <text x="936" y="438">analysis-ready</text>
+    </g>
+  </g>
+
+  <g stroke="#34D399" stroke-width="2" opacity="0.6">
+    <line x1="250" y1="360" x2="260" y2="360"/>
+    <line x1="466" y1="360" x2="476" y2="360"/>
+    <line x1="682" y1="360" x2="692" y2="360"/>
+    <line x1="898" y1="360" x2="908" y2="360"/>
+  </g>
+  <g fill="#34D399" opacity="0.8">
+    <path d="M260 356l8 4-8 4z"/>
+    <path d="M476 356l8 4-8 4z"/>
+    <path d="M692 356l8 4-8 4z"/>
+    <path d="M908 356l8 4-8 4z"/>
+  </g>
+
+  <line x1="56" y1="510" x2="1144" y2="510" stroke="#16323F" stroke-width="1.5"/>
+  <text x="56" y="548" fill="#F1F5F9" font-size="20" font-weight="700">Final cleaned table: 29 rows × 6 columns</text>
+  <text x="56" y="580" fill="#94A3B8" font-size="18">Saved as task 1_cleaned.csv · 4 missing ages, 7 missing salaries, 2 salary outliers removed</text>
+</svg>

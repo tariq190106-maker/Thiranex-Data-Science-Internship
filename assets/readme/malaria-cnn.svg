@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="mc-title mc-desc">
+  <title id="mc-title">Malaria CNN project: architecture, test results, and limitation</title>
+  <desc id="mc-desc">A diagram of a four-block convolutional neural network for malaria cell classification, followed by a confusion matrix and key metrics: 95.91 percent test accuracy, 94.44 percent parasitized recall, 249,153 trainable parameters, and 0.9913 validation AUC. The note states that the image-wise split is not patient-wise and results may be optimistic.</desc>
+
+  <rect width="1200" height="860" rx="24" fill="#06111D"/>
+  <circle cx="1080" cy="120" r="260" fill="#0E7490" opacity="0.08"/>
+
+  <text x="56" y="72" fill="#6EE7B7" font-size="16" font-weight="700" letter-spacing="2.2">FEATURED PROJECT · MALARIA CELL CLASSIFICATION</text>
+  <text x="52" y="140" fill="#F8FAFC" font-size="44" font-weight="800" letter-spacing="-1">Classifying infected red blood cells</text>
+  <text x="56" y="188" fill="#B7C7D1" font-size="20">A CNN trained on 27,558 NIH cell images to screen parasitized vs. uninfected cells.</text>
+  <line x1="56" y1="220" x2="1144" y2="220" stroke="#16323F" stroke-width="1.5"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g>
+      <rect x="56" y="260" width="132" height="120" rx="14" fill="#0B1E2C" stroke="#1D4A42" stroke-width="1.5"/>
+      <text x="122" y="306" fill="#F1F5F9" font-size="20" font-weight="700" text-anchor="middle">Input</text>
+      <text x="122" y="334" fill="#94A3B8" font-size="18" text-anchor="middle">128×128×3</text>
+    </g>
+    <g>
+      <rect x="202" y="260" width="132" height="120" rx="14" fill="#0B1E2C" stroke="#1D4A42" stroke-width="1.5"/>
+      <text x="268" y="306" fill="#F1F5F9" font-size="20" font-weight="700" text-anchor="middle">Augment</text>
+      <text x="268" y="334" fill="#94A3B8" font-size="18" text-anchor="middle">flip · rotate</text>
+    </g>
+    <g>
+      <rect x="348" y="260" width="250" height="120" rx="14" fill="#0E2A24" stroke="#34D399" stroke-width="1.6"/>
+      <text x="473" y="306" fill="#F1F5F9" font-size="20" font-weight="700" text-anchor="middle">4 conv blocks</text>
+      <text x="473" y="334" fill="#A7F3D0" font-size="18" text-anchor="middle">32 · 64 · 128 · 128 filters</text>
+    </g>
+    <g>
+      <rect x="612" y="260" width="112" height="120" rx="14" fill="#0B1E2C" stroke="#1D4A42" stroke-width="1.5"/>
+      <text x="668" y="306" fill="#F1F5F9" font-size="20" font-weight="700" text-anchor="middle">Global</text>
+      <text x="668" y="334" fill="#94A3B8" font-size="18" text-anchor="middle">avg pool</text>
+    </g>
+    <g>
+      <rect x="738" y="260" width="132" height="120" rx="14" fill="#0B1E2C" stroke="#1D4A42" stroke-width="1.5"/>
+      <text x="804" y="306" fill="#F1F5F9" font-size="20" font-weight="700" text-anchor="middle">Dense</text>
+      <text x="804" y="334" fill="#94A3B8" font-size="18" text-anchor="middle">64 units</text>
+    </g>
+    <g>
+      <rect x="884" y="260" width="112" height="120" rx="14" fill="#0B1E2C" stroke="#1D4A42" stroke-width="1.5"/>
+      <text x="940" y="306" fill="#F1F5F9" font-size="20" font-weight="700" text-anchor="middle">Dropout</text>
+      <text x="940" y="334" fill="#94A3B8" font-size="18" text-anchor="middle">0.3</text>
+    </g>
+    <g>
+      <rect x="1010" y="260" width="132" height="120" rx="14" fill="#0E2A24" stroke="#34D399" stroke-width="1.6"/>
+      <text x="1076" y="306" fill="#F1F5F9" font-size="20" font-weight="700" text-anchor="middle">Sigmoid</text>
+      <text x="1076" y="334" fill="#A7F3D0" font-size="18" text-anchor="middle">P(Par.)</text>
+    </g>
+
+    <g stroke="#34D399" stroke-width="2" opacity="0.65">
+      <line x1="190" y1="320" x2="198" y2="320"/>
+      <line x1="336" y1="320" x2="344" y2="320"/>
+      <line x1="600" y1="320" x2="608" y2="320"/>
+      <line x1="726" y1="320" x2="734" y2="320"/>
+      <line x1="872" y1="320" x2="880" y2="320"/>
+      <line x1="998" y1="320" x2="1006" y2="320"/>
+    </g>
+    <g fill="#34D399" opacity="0.8">
+      <path d="M198 316l8 4-8 4z"/>
+      <path d="M344 316l8 4-8 4z"/>
+      <path d="M608 316l8 4-8 4z"/>
+      <path d="M734 316l8 4-8 4z"/>
+      <path d="M880 316l8 4-8 4z"/>
+      <path d="M1006 316l8 4-8 4z"/>
+    </g>
+  </g>
+
+  <line x1="56" y1="420" x2="1144" y2="420" stroke="#16323F" stroke-width="1.5"/>
+  <text x="56" y="468" fill="#6EE7B7" font-size="16" font-weight="700" letter-spacing="2.2">TEST RESULTS</text>
+  <text x="56" y="508" fill="#F1F5F9" font-size="24" font-weight="700">Confusion matrix (test set)</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="528" fill="#94A3B8" font-size="18">Actual ↓</text>
+    <text x="56" y="588" fill="#94A3B8" font-size="18">Uninfected</text>
+    <text x="56" y="666" fill="#94A3B8" font-size="18">Parasitized</text>
+    <text x="215" y="528" fill="#94A3B8" font-size="18" text-anchor="middle">Uninfected</text>
+    <text x="333" y="528" fill="#94A3B8" font-size="18" text-anchor="middle">Parasitized</text>
+
+    <rect x="160" y="540" width="110" height="70" rx="8" fill="#0E2A24" stroke="#1D4A42"/>
+    <rect x="278" y="540" width="110" height="70" rx="8" fill="#1A1208" stroke="#F59E0B" stroke-opacity="0.65"/>
+    <rect x="160" y="618" width="110" height="70" rx="8" fill="#1A1208" stroke="#F59E0B" stroke-opacity="0.65"/>
+    <rect x="278" y="618" width="110" height="70" rx="8" fill="#0E2A24" stroke="#1D4A42"/>
+
+    <g fill="#F1F5F9" font-size="26" font-weight="700" text-anchor="middle">
+      <text x="215" y="588">2013</text>
+      <text x="333" y="588">54</text>
+      <text x="215" y="666">115</text>
+      <text x="333" y="666">1952</text>
+    </g>
+    <text x="56" y="716" fill="#94A3B8" font-size="18">4,134 test images · 2,067 per class</text>
+  </g>
+
+  <line x1="760" y1="510" x2="760" y2="700" stroke="#16283A" stroke-width="1.5"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="470" y="556" fill="#F8FAFC" font-size="44" font-weight="800" letter-spacing="-1">95.91%</text>
+    <text x="470" y="590" fill="#94A3B8" font-size="18">test accuracy</text>
+
+    <text x="810" y="556" fill="#6EE7B7" font-size="44" font-weight="800" letter-spacing="-1">94.44%</text>
+    <text x="810" y="590" fill="#94A3B8" font-size="18">parasitized recall</text>
+
+    <text x="470" y="676" fill="#F8FAFC" font-size="36" font-weight="800" letter-spacing="-1">249,153</text>
+    <text x="470" y="700" fill="#94A3B8" font-size="18">trainable parameters</text>
+
+    <text x="810" y="676" fill="#F8FAFC" font-size="36" font-weight="800" letter-spacing="-1">0.9913</text>
+    <text x="810" y="700" fill="#94A3B8" font-size="18">validation AUC · final epoch</text>
+  </g>
+
+  <line x1="56" y1="740" x2="1144" y2="740" stroke="#16323F" stroke-width="1.5"/>
+  <text x="56" y="776" fill="#B7C7D1" font-size="20">27,558 images · 13,779 per class · 19,290 / 4,134 / 4,134 split</text>
+  <text x="56" y="808" fill="#FCD34D" font-size="20">Limitation: image-wise split, not patient-wise — results may be optimistic.</text>
+  <text x="56" y="838" fill="#FCD34D" font-size="20">Educational project; not medical diagnosis.</text>
+</svg>

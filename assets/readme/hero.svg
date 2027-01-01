@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Data science, in practice — Thiranex Data Science Internship</title>
+  <desc id="hero-desc">A dark navy banner introducing two completed data science projects: cleaning and visualizing HR records, and classifying malaria-infected red blood cells with a convolutional neural network. The right panel shows 95.91 percent test accuracy and 94.44 percent parasitized recall.</desc>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#0E7490" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#06111D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="#06111D"/>
+  <circle cx="980" cy="190" r="340" fill="url(#glow)"/>
+  <line x1="720" y1="56" x2="720" y2="380" stroke="#16323F" stroke-width="1.5" opacity="0.8"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="78" fill="#6EE7B7" font-size="15" font-weight="700" letter-spacing="2.4">THIRANEX EDUTECH LLP / DATA SCIENCE INTERNSHIP</text>
+    <text x="52" y="164" fill="#F8FAFC" font-size="64" font-weight="800" letter-spacing="-1.6">Data science,</text>
+    <text x="52" y="230" fill="#F8FAFC" font-size="64" font-weight="800" letter-spacing="-1.6">in practice<tspan fill="#34D399">.</tspan></text>
+    <rect x="56" y="256" width="78" height="5" rx="2.5" fill="#34D399"/>
+    <text x="56" y="306" fill="#B7C7D1" font-size="20">Two completed projects: cleaning and visualizing HR data,</text>
+    <text x="56" y="334" fill="#B7C7D1" font-size="20">and classifying malaria-infected red blood cells with a CNN.</text>
+    <text x="56" y="372" fill="#7C8EA3" font-size="14" letter-spacing="1.4">18 DEC 2026 — 17 JAN 2027   ·   PYTHON   ·   TENSORFLOW / KERAS</text>
+    <text x="56" y="398" fill="#7C8EA3" font-size="15" letter-spacing="1.4">2 OF 4 TASKS COMPLETE</text>
+  </g>
+
+  <g>
+    <rect x="740" y="58" width="404" height="350" rx="22" fill="#0B1E2C" stroke="#16403A" stroke-width="1.5"/>
+    <circle cx="1112" cy="104" r="26" fill="none" stroke="#34D399" stroke-width="1.5" opacity="0.55"/>
+    <circle cx="1112" cy="104" r="5" fill="#34D399" opacity="0.9"/>
+    <text x="768" y="104" fill="#6EE7B7" font-size="15" font-weight="700" letter-spacing="2.2">MALARIA CNN · TEST RESULTS</text>
+    <text x="768" y="190" fill="#F8FAFC" font-size="56" font-weight="800" letter-spacing="-1.2">95.91%</text>
+    <text x="768" y="218" fill="#94A3B8" font-size="18">test accuracy</text>
+    <text x="980" y="190" fill="#6EE7B7" font-size="34" font-weight="800">94.44%</text>
+    <text x="980" y="218" fill="#94A3B8" font-size="18">parasitized recall</text>
+    <line x1="768" y1="248" x2="1112" y2="248" stroke="#16403A" stroke-width="1.5"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#B7C7D1">
+      <text x="768" y="286">27,558 images · 13,779 per class</text>
+      <text x="768" y="322">19,290 / 4,134 / 4,134 split</text>
+      <text x="768" y="358">249,153 trainable parameters</text>
+    </g>
+    <rect x="768" y="368" width="344" height="34" rx="17" fill="#0E2A24" stroke="#1D4A42" stroke-width="1.2"/>
+    <text x="940" y="391" fill="#A7F3D0" font-size="18" text-anchor="middle">20 epochs · early stopping</text>
+  </g>
+</svg>

@@ -1,31 +1,13 @@
-<div align="center">
-
-<img src="assets/readme-hero.svg" alt="Thiranex Data Science Internship — Data to insight to intelligent models" width="100%">
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Data science, in practice — a dark navy banner for the Thiranex Data Science Internship, featuring a malaria CNN test-results panel with 95.91% accuracy and 94.44% parasitized recall.">
+</p>
 
 # Data Science Internship
 ### Thiranex EduTech LLP
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/TensorFlow%20%2F%20Keras-Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow and Keras">
-  <img src="https://img.shields.io/badge/Status-In%20Progress-168A65?style=flat-square" alt="In progress">
-</p>
+**A hands-on record of cleaning data, exploring it visually, and building models that generalize — presented as two completed projects and a clear plan for what comes next.**
 
-**A hands-on learning record in data preparation, exploratory analysis, visualization, and machine learning.**
-
-[Internship work](#-internship-work) · [Featured project](#-featured-project-malaria-cell-classification) · [Tech stack](#-tools--technologies)
-
-</div>
-
----
-
-## Overview
-
-This repository documents my practical work, assignments, experiments, and learning during my **Data Science Internship at Thiranex EduTech LLP**.
-
-The notebooks follow a practical workflow: prepare data, explore patterns, build models, and evaluate results. The repository is intended as a transparent record of the work and concepts I am learning—not as a collection of production-ready systems.
+[Internship at a glance](#-internship-at-a-glance) · [Task progress](#-task-progress) · [Malaria CNN](#-featured-project-malaria-cell-classification) · [Task 01](#-task-01--data-cleaning-and-visualization)
 
 ## Internship at a glance
 
@@ -39,42 +21,91 @@ The notebooks follow a practical workflow: prepare data, explore patterns, build
 | **Department** | Computer Science and Engineering |
 | **University** | Nagaland University |
 | **Roll number** | 2303335 |
+| **Status** | 2 of 4 tasks complete; internship ongoing |
 
-## 🧭 Internship work
+## 🧭 Task progress
 
-The work is organized by task. Each task folder contains the relevant notebook and supporting files.
+<p align="center">
+  <img src="./assets/readme/task-progress.svg" width="100%" alt="Task progress board showing Task 01 and Task 02 completed, and Tasks 03 and 04 planned.">
+</p>
 
-| Task | Focus | Progress |
-|---|---|---|
-| [Task 01 — Data Cleaning and Visualization](Task%2001%20-Data%20Cleaning%20and%20Visualization/) | Data preparation, cleaning, exploration, and visual analysis | **Completed** |
-| [Task 02 — Predictive Modeling Using Machine Learning](Task02-Predictive%20Modeling%20Using%20Machine%20Learning/) | Predictive modeling and malaria cell image classification | **Completed** |
-| Task 03 | Machine learning | Upcoming |
-| Task 04 | Model evaluation | Upcoming |
+- [Task 01 — Data Cleaning and Visualization](Task%2001%20-Data%20Cleaning%20and%20Visualization/data_cleaning_visualization.ipynb) — cleaned 42 records down to 29 analysis-ready rows, handled 11 missing values and 2 salary outliers, and produced 7 visualizations.
+- [Task 02 — Predictive Modeling Using Machine Learning](Task02-Predictive%20Modeling%20Using%20Machine%20Learning/Predictive%20Modeling%20Using%20Machine%20Learning.ipynb) — trained a 249,153-parameter CNN on 27,558 cell images; 95.91% test accuracy and 94.44% parasitized recall.
+- **Task 03 — Machine learning:** planned.
+- **Task 04 — Model evaluation:** planned.
 
 ## 🔬 Featured project: Malaria cell classification
 
-For Task 02, I built a **Convolutional Neural Network (CNN) using Keras** to classify red blood cell images into two categories:
+<p align="center">
+  <img src="./assets/readme/malaria-cnn.svg" width="100%" alt="Malaria CNN architecture and test results, including a confusion matrix with 2013, 54, 115, and 1952 predictions, 95.91 percent test accuracy, 94.44 percent parasitized recall, 249,153 trainable parameters, and 0.9913 validation AUC.">
+</p>
 
-- **Parasitized**
-- **Uninfected**
-
-<details>
-<summary><strong>Project details</strong></summary>
+For Task 02, I built a **Convolutional Neural Network (CNN) in Keras** to classify red blood cell images as **Parasitized** or **Uninfected**. The model learns features directly from cells and is evaluated with a confusion matrix, classification report, and ROC-AUC curve, with particular attention to catching parasitized cells.
 
 | Component | Details |
 |---|---|
 | Dataset | [NIH Malaria Cell Images](https://www.kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria) |
-| Dataset size | 27,558 images across two balanced classes |
+| Dataset size | 27,558 images across two balanced classes (13,779 each) |
 | Data availability | Dataset is not stored in this repository |
-| Data split | 70% training · 15% validation · 15% testing (stratified) |
-| Image preprocessing | Resize to 128 × 128 and rescale |
-| Augmentation | Random flips and rotations |
-| Evaluation | Confusion matrix, classification report, and ROC-AUC |
+| Data split | 70% training · 15% validation · 15% test, stratified (19,290 / 4,134 / 4,134) |
+| Input | 128 × 128 × 3, batched at 32 |
+| Augmentation | Horizontal/vertical flips and small rotations, applied only during training |
+| Model | 4 conv blocks (32, 64, 128, 128 filters) + max pooling, global average pooling, Dense 64, Dropout 0.3, sigmoid output |
+| Parameters | 249,153 trainable (973.25 KB) |
+| Training | Up to 20 epochs; all 20 completed with Adam 1e-3, binary crossentropy, accuracy + AUC, and early stopping (patience 4) |
+| Results | 95.91% test accuracy; parasitized precision 0.9731 / recall 0.9444 / F1 0.9585; uninfected precision 0.9460 / recall 0.9739 / F1 0.9597 |
 | Saved model | `malaria_cnn.keras` |
 
-</details>
+**Test-set confusion matrix** (actual rows, predicted columns):
 
-**Important limitation:** The split is image-wise rather than patient-wise, so the test results may be optimistic. This is an educational project and is **not intended for medical diagnosis**.
+|  | Predicted Uninfected | Predicted Parasitized |
+|---|---:|---:|
+| **Actual Uninfected** | 2,013 | 54 |
+| **Actual Parasitized** | 115 | 1,952 |
+
+<p align="center">
+  <img src="./assets/readme/malaria-confusion-matrix.png" width="48%" alt="Confusion matrix for the malaria CNN test set">
+  <img src="./assets/readme/malaria-roc.png" width="48%" alt="ROC curve for the malaria CNN test set">
+</p>
+
+<p align="center">
+  <img src="./assets/readme/malaria-training-curves.png" width="88%" alt="Training and validation loss, accuracy, and AUC curves">
+</p>
+
+> **Limitation:** the split is image-wise rather than patient-wise, so test results may be optimistic. This is an educational project and is **not intended for medical diagnosis**.
+
+### What the project demonstrates
+
+- A complete image-classification pipeline: data discovery, EDA, stratified splitting, augmentation, training, evaluation, and artifact saving.
+- Careful error analysis: the model catches most parasitized cells, while the remaining false negatives and false positives are visible in the confusion matrix.
+- Honest scoping: the notebook documents an educational screening aid, not a clinical diagnostic tool.
+
+## 📊 Task 01 — Data Cleaning and Visualization
+
+<p align="center">
+  <img src="./assets/readme/task01-pipeline.svg" width="100%" alt="Task 01 cleaning pipeline from 42 raw records to 29 analysis-ready rows">
+</p>
+
+Task 01 uses a small HR dataset to practice the data-preparation steps that precede modeling. The notebook loads 42 records with five columns, identifies 11 missing values (4 ages and 7 salaries), fills them with the median and mean respectively, removes duplicates by name and age, filters salary outliers with a 1.5×IQR rule, converts join dates to datetime, and one-hot encodes department. The result is **29 rows × 6 columns**, saved as `task 1_cleaned.csv`.
+
+**What the notebook covers**
+
+- Missing-value handling: 4 missing ages and 7 missing salaries, with no missing join dates.
+- Data cleaning: string trimming/lowercasing, duplicate removal by `Name` + `Age`, and datetime conversion.
+- Outlier handling: a 1.5×IQR rule on `Salary` removes two high-salary rows.
+- Feature preparation: one-hot encoding of `Department` with `drop_first=True`, producing `Department_HR` and `Department_IT`.
+- Visualization: department counts, salary distribution, salary-vs-age relationships, and a correlation heatmap.
+
+<p align="center">
+  <img src="./assets/readme/task01-salary-age.png" width="48%" alt="Scatter plot of salary versus age, colored by department">
+  <img src="./assets/readme/task01-correlation.png" width="48%" alt="Correlation heatmap of the cleaned task 01 dataset">
+</p>
+
+<p align="center">
+  <img src="./assets/readme/task01-department.png" width="31%" alt="Department distribution">
+  <img src="./assets/readme/task01-salary.png" width="31%" alt="Salary distribution">
+  <img src="./assets/readme/task01-salary-age.png" width="31%" alt="Salary versus age">
+</p>
 
 ## 🧰 Tools & technologies
 
@@ -88,34 +119,7 @@ For Task 02, I built a **Convolutional Neural Network (CNN) using Keras** to cla
 | Deep learning | TensorFlow, Keras |
 | Version control | Git, GitHub |
 
-## 📁 Repository structure
-
-```text
-Thiranex-Data-Science-Internship/
-│
-├── Task 01 -Data Cleaning and Visualization/
-│   ├── data_cleaning_visualization.ipynb
-│   ├── task1.csv
-│   ├── task1_cleaned.csv
-│   └── plots/
-│
-├── Task02-Predictive Modeling Using Machine Learning/
-│   ├── Predictive Modeling Using Machine Learning.ipynb
-│   ├── malaria_cnn.keras
-│   └── plots/
-│
-├── assets/
-│   └── readme-hero.svg
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
-*The `plots/` entries represent supporting visualizations; exact filenames may vary as the work develops.*
-
 ## 🎯 Learning objectives
-
-Through these tasks, I aim to:
 
 - Build practical Python skills for data science.
 - Apply data cleaning and preprocessing techniques.
