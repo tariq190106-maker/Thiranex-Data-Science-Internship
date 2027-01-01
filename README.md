@@ -5,49 +5,23 @@
 # Data Science Internship
 ### Thiranex EduTech LLP
 
-<h3 align="center">🛠️ Technologies & Tools</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-orange?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Tasks-02%2F04-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/CNN-Image_Classification-purple?style=flat-square" />
-  <img src="https://img.shields.io/badge/Test_Accuracy-95.91%25-brightgreen?style=flat-square" />
-  <img src="https://img.shields.io/badge/Validation_AUC-0.9913-success?style=flat-square" />
-</p>
-
-### 🧭 Repository Intelligence
 
 <p align="center">
   <a href="https://gitdiagram.com/tariq190106-maker/Thiranex-Data-Science-Internship">
-    <img src="https://img.shields.io/badge/GitDiagram-Explore%20Architecture-6C5CE7?style=for-the-badge" alt="Explore with GitDiagram"/>
+    <img src="https://gitdiagram.com/diagram-badge.svg" alt="Architecture diagram" />
   </a>
   <a href="https://deepwiki.com/tariq190106-maker/Thiranex-Data-Science-Internship">
-    <img src="https://img.shields.io/badge/DeepWiki-Ask%20Repository-0B7285?style=for-the-badge" alt="Explore with DeepWiki"/>
-  </a>
-  <a href="https://github.com/abhigyanpatwari/GitNexus">
-    <img src="https://img.shields.io/badge/GitNexus-Code%20Intelligence-2E8B57?style=for-the-badge" alt="GitNexus"/>
+    <img src="https://img.shields.io/badge/DeepWiki-Explore%20Documentation-blue?style=for-the-badge&logo=readthedocs" alt="Ask DeepWiki" />
   </a>
 </p>
-
 
 
 
