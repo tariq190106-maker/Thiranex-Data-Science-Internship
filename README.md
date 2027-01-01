@@ -34,6 +34,20 @@
   <img src="https://img.shields.io/badge/Validation_AUC-0.9913-success?style=flat-square" />
 </p>
 
+### 🧭 Repository Intelligence
+
+<p align="center">
+  <a href="https://gitdiagram.com/tariq190106-maker/Thiranex-Data-Science-Internship">
+    <img src="https://img.shields.io/badge/GitDiagram-Explore%20Architecture-6C5CE7?style=for-the-badge" alt="Explore with GitDiagram"/>
+  </a>
+  <a href="https://deepwiki.com/tariq190106-maker/Thiranex-Data-Science-Internship">
+    <img src="https://img.shields.io/badge/DeepWiki-Ask%20Repository-0B7285?style=for-the-badge" alt="Explore with DeepWiki"/>
+  </a>
+  <a href="https://github.com/abhigyanpatwari/GitNexus">
+    <img src="https://img.shields.io/badge/GitNexus-Code%20Intelligence-2E8B57?style=for-the-badge" alt="GitNexus"/>
+  </a>
+</p>
+
 
 
 
